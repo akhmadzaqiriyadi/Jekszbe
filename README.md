@@ -1,4 +1,4 @@
-# jekszbe
+# Jekszbe
 
 > Production-ready Bun + ElysiaJS backend boilerplate. Ship fast, sleep well.
 
